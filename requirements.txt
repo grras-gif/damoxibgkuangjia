@@ -1,0 +1,12 @@
+torch>=1.13.0
+transformers>=4.26.0
+datasets>=2.8.0
+tokenizers>=0.13.2
+tqdm>=4.64.1
+numpy>=1.24.2
+pandas>=1.5.3
+argparse>=1.4.0
+matplotlib>=3.7.1
+accelerate>=0.18.0
+sentencepiece>=0.1.97
+scikit-learn>=1.2.2

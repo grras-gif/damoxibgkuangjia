@@ -1,0 +1,26 @@
+{
+    "model": {
+        "name": "gpt2",
+        "max_length": 512,
+        "d_model": 768,
+        "nhead": 12,
+        "num_layers": 12
+    },
+    "training": {
+        "batch_size": 8,
+        "epochs": 10,
+        "learning_rate": 5e-5,
+        "weight_decay": 0.01,
+        "log_step": 10,
+        "save_step": 100
+    },
+    "data": {
+        "train_path": "data/train.txt",
+        "val_path": "data/val.txt"
+    },
+    "generation": {
+        "max_length": 100,
+        "temperature": 0.7,
+        "top_k": 50
+    }
+}
